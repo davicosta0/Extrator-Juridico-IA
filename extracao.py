@@ -6,7 +6,7 @@ print("Iniciando o motor OCR em Lote...")
 # Inicializa o OCR
 ocr = PaddleOCR(use_textline_orientation=True, lang='pt')
 
-pasta_pdfs = r"C:\Pf\seistestes\seis"
+pasta_pdfs = r"caminho da pasta que contem os pdf"
 
 if not os.path.exists(pasta_pdfs):
     print(f"Erro: A pasta '{pasta_pdfs}' não foi encontrada.")
@@ -38,6 +38,6 @@ else:
                             arquivo_txt.write(texto + '\n')
 
         print("\n" + "="*50)
-        print(f"PROCESSAMENTO EM LOTE CONCLUÍDO COM SUCESSO!")
+        print(f"PROCESSAMENTO EM LOTE CONCLUÍDO COM SUCESSO")
         print(f"Todos os {len(arquivos_pdf)} PDFs foram unidos no '{arquivo_saida}'.")
         print("="*50)
