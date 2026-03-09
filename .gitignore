@@ -1,0 +1,16 @@
+# Ignorar ambientes virtuais
+ocr_env/
+venv/
+env/
+
+# Ignorar documentos reais e extrações (Segurança de Dados)
+*.pdf
+*.txt
+
+# Exceção: Permitir o arquivo de requisitos e o README
+!requirements.txt
+!README.md
+
+# Ignorar caches do Python
+__pycache__/
+*.pyc
